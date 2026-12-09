@@ -4,8 +4,6 @@
 #include <string>
 #include <functional>
 #include <sstream>
-#include <queue>
-#include <unordered_set>
 #include <cmath>
 
 const std::string INPUT_FILE = "../inputs/in-day08.txt";
@@ -13,11 +11,6 @@ const std::string INPUT_FILE = "../inputs/in-day08.txt";
 std::string _seed;
 int _pw_start;
 int _pw_length;
-
-int f(int in) {
-    int m = in - 6;                       // in must be >= 6
-    return (1 + (int)std::sqrt(1 + 8.0 * m)) / 2;
-}
 
 void part1()
 {
